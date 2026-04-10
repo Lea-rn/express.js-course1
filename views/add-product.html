@@ -4,23 +4,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Add Product</title>
+    <link rel="stylesheet" href="/css/style.css" />
   </head>
   <body>
     <header>
-      <nav>
-        <ul>
-          <li>
-            <a href="/">Shop</a>
-          </li>
-          <li>
-            <a href="/add-product">Add Product</a>
-          </li>
-        </ul>
+      <nav class="nav">
+        <a href="/">Shop</a>
+
+        <a href="/admin/add-product">Add Product</a>
       </nav>
     </header>
 
     <main>
-      <form action="/product" method="post">
+      <form action="/admin/product" method="post">
         <input type="text" name="title" />
         <button type="submit">Add Product</button>
       </form>
